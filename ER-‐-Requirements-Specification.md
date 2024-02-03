@@ -39,15 +39,13 @@ The platform boasts an adaptive design, providing a pleasant browsing experience
 
 ### 1. Actors
 
-
+![diagram drawio (3)](https://github.com/domingosneto03/YourOwnBuild/assets/94236502/466d88d2-6aa6-453f-8432-0e9f43991e88)
 
 Figure 1: Diagram identifying the actors 
 
 | Identifier    | Description                                                                                                                                                                                 |
 |---------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Non-Authenticated User          | Unauthenticated user that can register itself in the system and has access to public information.                                                                                                                                        |
-![diagram drawio (3)](https://github.com/domingosneto03/YourOwnBuild/assets/94236502/466d88d2-6aa6-453f-8432-0e9f43991e88)
-
 | Authenticated User       | Authenticated user that can create, browse and join new projects                                                                                                           |
 | Project Member        | Authenticated user that joined a project, therefore can participate on the tasks and contribute for the planning.                                                                             |
 | Coordinator   | Authenticated user that created a project, therefore responsible for managing project members, approve and supervision activities, has permission to use every feature available for members. |
