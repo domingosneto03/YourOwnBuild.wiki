@@ -205,7 +205,7 @@ A set of wireframes, defining the functionality and the content for each page. W
 
 > Sitemap presenting the overall structure of the web application.  
 
-![Diagrama_sem_nome.drawio](uploads/0097c06e7e862d2be4bea31776cd2f13/Diagrama_sem_nome.drawio.png)
+![Diagrama_sem_nome drawio](https://github.com/domingosneto03/YourOwnBuild/assets/94236502/99a39152-3e78-44f3-b31c-eb4905d0d023)
 
 Figure 2: YourOwnBuild sitemap
 
@@ -216,9 +216,10 @@ Figure 2: YourOwnBuild sitemap
 
 #### UI01: My projects
 
-![image](uploads/a313b705d969e58afc714a01e0528417/image.png)
+![image](https://github.com/domingosneto03/YourOwnBuild/assets/94236502/39433d1e-8d1f-4943-9ddd-cc1031a24b77)
 
 Figure 3: YourOwnBuild wireframe 1
+
 
 Wireframe 1:
 1. Buttons to search, watch notifications and go to the profile page.
@@ -232,7 +233,7 @@ Wireframe 1:
 
 #### UI02: Project tasks
 
-![image](uploads/e2d253bc41ff8c9dcd8b9ab30824721d/image.png)
+![image (1)](https://github.com/domingosneto03/YourOwnBuild/assets/94236502/0fa693fd-f18d-4fb8-98ef-cc44b24d3cba)
 
 Figure 4: YourOwnBuild wireframe 2
 
@@ -244,6 +245,7 @@ Wireframe 2:
 
 
 ## Revision history
+
 
 ### Artifacts: A1
 
